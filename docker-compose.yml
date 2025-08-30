@@ -1,0 +1,8 @@
+services:
+  stencilbox:
+    container_name: StencilBox
+    image: ghcr.io/jamesread/stencilbox:latest
+    volumes:
+      - ./stencilbox-config:/config
+    ports:
+      - "4337:8080"

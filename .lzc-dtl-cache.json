@@ -1,0 +1,30 @@
+{
+  "name": "StencilBox",
+  "package": "xyz.mxue.app.stencilbox",
+  "description": "使用时尚模板将 YAML 构建为超级快速简单的静态站点",
+  "homepage": "https://github.com/jamesread/StencilBox",
+  "author": "jamesread",
+  "app_features": [],
+  "subdomain": "stencilbox",
+  "version": "0.0.1",
+  "iconPath": "logo.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "stencilbox_4337_8080": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_ghcr.io_jamesread_stencilbox_latest": {
+    "originalImage": "ghcr.io/jamesread/stencilbox:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/jamesread/stencilbox:f664c4748e11f2ec",
+    "timestamp": "2025-08-30T15:12:42.152Z"
+  },
+  "stencilbox_volume_/config_action": "emptyDir",
+  "stencilbox_volume_/config_location": "app_data"
+}

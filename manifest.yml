@@ -1,0 +1,21 @@
+lzc-sdk-version: "0.1"
+name: StencilBox
+package: xyz.mxue.app.stencilbox
+version: 0.0.1
+description: 使用时尚模板将 YAML 构建为超级快速简单的静态站点
+homepage: https://github.com/jamesread/StencilBox
+author: jamesread
+application:
+  subdomain: stencilbox
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://stencilbox.xyz.mxue.app.stencilbox.lzcapp:8080/
+services:
+  stencilbox:
+    image: registry.lazycat.cloud/mxuexxmy/jamesread/stencilbox:f664c4748e11f2ec
+    binds:
+      - /lzcapp/var/config:/config
